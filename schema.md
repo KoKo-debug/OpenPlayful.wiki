@@ -2,10 +2,10 @@
 | Column Name    | Data Type | Details                 | 
 |----------------|-----------|-------------------------|
 | id             |integer    |not null, primary key    |
-|first name      |string     |not null                 |
-|last name       |string     |not null                 |
+|first_name      |string     |not null                 |
+|last_name       |string     |not null                 |
 |email           |string     |not null, indexed, unique|
-|primary location|string     |not null                 |
+|primary_location|integer    |not null                 |
 |password_digest |string     |not null                 |
 |session_token   |string     |not null, indexed, unique|
 |created_at      |datetime   |not null                 |
@@ -15,6 +15,16 @@
 | Column Name    | Data Type | Details                 | 
 |----------------|-----------|-------------------------|
 | id             |integer    |not null, primary key    |
+|name            |string     |not null                 |
+|animal          |string     |not null                 |
+|description     |text       |not null                 |
+|cost            |integer    |not null, indexed        |
+|averate_rating  |integer    |indexed                  |
+|number_reviews  |integer    |default 0                |
+|street          |string     |not null                 |
+|city            |string     |not null, indexed        |
+|country         |string     |not null, indexed        |
+|phone number    |string     |not null                 |
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
 
@@ -24,7 +34,34 @@
 | id             |integer    |not null, primary key    |
 |rating          |integer    |not null                 |
 |body            |text       |not null                 |
-|user id         |integer    |not null, primary key    |
-|cafe id         |integer    |not null, primary key    |
+|overall         |integer    |not null, between 0 and 5|
+|food            |integer    |not null, between 0 and 5|
+|service         |integer    |not null, between 0 and 5|
+|value           |integer    |not null, between 0 and 5|
+|ambience        |integer    |not null, between 0 and 5|
+|user_id         |integer    |not null, indexed, foreign key|
+|cafe_id         |integer    |not null, indexed, foreign key|
+|created_at      |datetime   |not null                 |
+|updated_at      |datetime   |not null                 |
+
+### favorites
+| Column Name    | Data Type | Details                 | 
+|----------------|-----------|-------------------------|
+| id             |integer    |not null, primary key    |
+|user_id         |integer    |not null, indexed, foreign key|
+|cafe_id         |integer    |not null, indexed, foreign key|
+|created_at      |datetime   |not null                 |
+|updated_at      |datetime   |not null                 |
+
+### reservations
+| Column Name    | Data Type | Details                 | 
+|----------------|-----------|-------------------------|
+| id             |integer    |not null, primary key    |
+|date            |date       |not null, indexed        |
+|party_size      |integer    |not null                 |
+|time            |time       |not null, indexed        |
+|cancelled       |boolean    |not null, default false  |
+|user_id         |integer    |not null, indexed, foreign key|
+|cafe_id         |integer    |not null, indexed, foreign key|
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
