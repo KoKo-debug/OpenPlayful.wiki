@@ -20,8 +20,9 @@ Welcome to the OpenPlayful wiki!
 * Users write a body of text for the review
 * User's name will appear along with location and number of reviews
 
-## 6) Favorites
-* A panel of clickable favorite restaurants
-* shows picture, rating, number of reviews, category of cafe, $ rating, location, and number of booked times today
+## 6) Profile page
+* profile page should have list of favorite restaurants
+* upcoming / cancelled / past reservations
+* reviews made by user
 
 ## 7) Production README
