@@ -8,6 +8,7 @@
 |primary_location|integer    |not null                 |
 |password_digest |string     |not null                 |
 |session_token   |string     |not null, indexed, unique|
+|location_id     |integer    |not null                 |
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
 
@@ -19,11 +20,11 @@
 |animal          |string     |not null                 |
 |description     |text       |not null                 |
 |cost            |integer    |not null, indexed        |
-|averate_rating  |integer    |indexed                  |
+|averate_rating  |float      |indexed                  |
 |number_reviews  |integer    |default 0                |
-|street          |string     |not null                 |
-|city            |string     |not null, indexed        |
-|country         |string     |not null, indexed        |
+|address         |string     |not null, indexed        |
+|longitude       |float      |not null                 |
+|latitude        |float      |not null                 |
 |phone number    |string     |not null                 |
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
@@ -65,3 +66,9 @@
 |cafe_id         |integer    |not null, indexed, foreign key|
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
+
+### location
+| Column Name    | Data Type | Details                 | 
+|----------------|-----------|-------------------------|
+| id             |integer    |not null, primary key    |
+|name            |string     |not null                 |
