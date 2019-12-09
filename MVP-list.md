@@ -4,13 +4,17 @@ Welcome to the OpenPlayful wiki!
 ## 1) Hosting on Heroku
 
 ## 2) New account creation, login, and guest/demo login (2 days)
-* Users can sign up/sign in and make reservations/write reviews
-* Demo users can view pages but can't make reservations or write reviews
+* Users can sign up,login, and logout
+* There is a demo login/logout
+* Users can make/cancel reservations and write/edit/delete reviews
+* Demo users can view pages and favorite cafes but can't make reservations or write reviews
 
-## 3) Create and search restaurants (2 days)
-* Users can search for restaurants
-* users can search by name, date, animal
-* Users can post/create restaurants (? not sure about this)
+
+## 3) Create and search restaurants (3 days)
+* Users can create restaurants
+* Users can search for restaurants by name, date, animal
+* Users can view a list of restaurants based on search words
+
 
 ## 4) Reservations (2 days)
 * Users should be able to make reservations and receive confirmation on date/time
