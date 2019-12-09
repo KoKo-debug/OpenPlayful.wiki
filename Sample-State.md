@@ -6,8 +6,7 @@
           id: 22,
           firstName: "David",
           lastName: "Bobo",
-          primaryLocation: 3,
-          locationId: 2
+          locationId: 2,
           reviewIds: [1, 3],
           favoriteCafeIds: [3, 5],
           reservationIds: [2, 3, 5]
@@ -16,7 +15,7 @@
           id: 25,
           firstName: "john",
           lastName: "Roro",
-          primaryLocation: 2,
+          locationId: 5,
           reviewIds: [],
           favoriteCafeIds: [],
           reservationIds: []
@@ -31,7 +30,10 @@
            cost: 3,
            average_rating: 3.4,
            number_reviews: 25,
-           address: "1 Main St., New York, United States",
+           address: "1 Main St. New York, New York 10010 United States",
+           lat: 24.2455,
+           long: 53.2929,
+           locationId: 1
            phone_number: "111-222-3333"
          }
      },
@@ -64,7 +66,21 @@
          time: 6:00:00,
          cancelled: false 
        }
-     }  
+     },
+     locations: {
+        1: {
+          id: 1,
+          name: "New York",
+          lat: 23.1343,
+          long: 53.2321,
+        },
+        21: {
+          id: 21
+          name: "Florida",
+          lat: 56.2131,
+          long: 25.2144,
+        }
+      } 
    },
    ui: {
       loading: true/false
