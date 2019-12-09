@@ -7,6 +7,7 @@
           firstName: "David",
           lastName: "Bobo",
           primaryLocation: 3,
+          locationId: 2
           reviewIds: [1, 3],
           favoriteCafeIds: [3, 5],
           reservationIds: [2, 3, 5]
