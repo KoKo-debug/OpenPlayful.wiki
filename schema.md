@@ -71,6 +71,7 @@
 | Column Name    | Data Type | Details                 | 
 |----------------|-----------|-------------------------|
 |id              |integer    |not null, primary key    |   
-|name            |string     |not null, indexed        |  
+|name            |string     |not null, indexed        | 
+|lat             |float      |not null                 |  
 |long            |float      |not null                 |   
-|lat             |float      |not null                 | 
+
