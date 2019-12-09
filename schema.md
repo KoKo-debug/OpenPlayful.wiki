@@ -21,6 +21,9 @@
 |cost            |integer    |not null, indexed        |
 |averate_rating  |float      |indexed                  |
 |number_reviews  |integer    |default 0                |
+|address         |string     |not null                 |
+|long            |float      |not null                 |   
+|lat             |float      |not null                 | 
 |location_id     |integer    |not null                 |
 |phone number    |string     |not null                 |
 |created_at      |datetime   |not null                 |
@@ -68,7 +71,6 @@
 | Column Name    | Data Type | Details                 | 
 |----------------|-----------|-------------------------|
 |id              |integer    |not null, primary key    |   
-|name            |string     |                         | 
-|address         |string     |                         |   
+|name            |string     |not null, indexed        |  
 |long            |float      |not null                 |   
 |lat             |float      |not null                 | 
