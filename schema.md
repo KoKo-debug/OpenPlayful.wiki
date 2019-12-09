@@ -8,7 +8,7 @@
 |primary_location|integer    |not null                 |
 |password_digest |string     |not null                 |
 |session_token   |string     |not null, indexed, unique|
-|location_id     |integer    |not null                 |
+|location_id     |integer    |                         |
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
 
