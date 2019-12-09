@@ -1,37 +1,37 @@
 Components are organized as follows:
 
-* **Root**
-     * **App**
-          * **NavBar**
+* `Root`
+     * `App`
+          * `NavBar`
           * (main component here)
-          * **Footer**
+          * `Footer`
 
-The following routes, defined in App, will render components between NavBar and Footer.
+The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-* **/**
-    * SearchForm
-    * FeaturedCafeIndex
-        * CafeIndexItem
-    * FeaturedCityIndex
-        * CafeIndexItem
+* `/`
+    * `SearchForm`
+    * `FeaturedCafeIndex`
+        * `CafeIndexItem`
+    * `FeaturedCityIndex`
+        * `CafeIndexItem`
 
 
-* **/login**
-    * SessionForm 
+* `/login`
+    * `SessionForm`
 
-* **/signup**
-    * SessionForm
+*`/signup`
+    * `SessionForm`
 
-* **/users/:userId**
-    * Profile
-         * FavoriteComponent 
-         * ReservationComponent
+* `/users/:userId`
+    * `Profile`
+         * `FavoriteComponent`
+         * `ReservationComponent`
 
-* **/cafes**
-   * CafeIndex
+* `/cafes`
+   * `CafeIndex`
 
-* **/cafes/:cafeId**
-   * CafeShow
-   * ReviewIndex
-      * ReviewIndexItem
-   * ReservationForm
+* `/cafes/:cafeId`
+   * `CafeShow`
+   * `ReviewIndex`
+      * `ReviewIndexItem`
+   * `ReservationForm`
