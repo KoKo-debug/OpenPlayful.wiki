@@ -30,10 +30,7 @@
            cost: 3,
            average_rating: 3.4,
            number_reviews: 25,
-           street: "1 Main St.",
-           city: "New York",
-           state: "New York",
-           country: "United States",
+           address: "1 Main St., New York, United States",
            phone_number: "111-222-3333"
          }
      },
