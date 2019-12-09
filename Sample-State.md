@@ -4,18 +4,21 @@
     users: {
        22: {
           id: 22,
-          first_name: "David",
-          last_name: "Bobo",
-          primary_location: 3,
-          review_ids: [1, 3],
-          favorite_cafe_ids: [3, 5],
-          reservation_ids: [2, 3, 5]
+          firstName: "David",
+          lastName: "Bobo",
+          primaryLocation: 3,
+          reviewIds: [1, 3],
+          favoriteCafeIds: [3, 5],
+          reservationIds: [2, 3, 5]
         },
        25: {
           id: 25,
-          first_name: "john",
-          last_name: "Roro",
-          primary_location: 2,
+          firstName: "john",
+          lastName: "Roro",
+          primaryLocation: 2,
+          reviewIds: [],
+          favoriteCafeIds: [],
+          reservationIds: []
         }
      },
      cafes: {
@@ -37,6 +40,7 @@
      reviews: {
          12: {
            id: 12,
+           userId: 3,
            rating: 5,
            body: "Very fun place, tasty drinks as well."
            overall: 4,
@@ -48,15 +52,15 @@
      },
      favorites: {
         1: {
-           user_id: 15,
-           cafe_id: 2
+           userId: 15,
+           cafeId: 2
         }
      },
      reservations: {
        23: {
          id: 23,
-         user_id: 35,
-         cafe_id: 1,
+         userId: 35,
+         cafeId: 1,
          date: "11/30/2019",
          party_size: 2,
          time: 6:00:00,
