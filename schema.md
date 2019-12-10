@@ -67,7 +67,7 @@
 |created_at      |datetime   |not null                 |
 |updated_at      |datetime   |not null                 |
 
-### location
+### locations
 | Column Name    | Data Type | Details                 | 
 |----------------|-----------|-------------------------|
 |id              |integer    |not null, primary key    |   
