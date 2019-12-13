@@ -75,3 +75,8 @@
 |lat             |float      |not null                 |  
 |long            |float      |not null                 |   
 
+### photos
+| Column Name    | Data Type | Details                 | 
+|----------------|-----------|-------------------------|
+|id              |integer    |not null, primary key    |
+|url             |string     |not null                 |    
