@@ -10,23 +10,25 @@ Welcome to the OpenPlayful wiki!
 * Demo users can view pages and favorite cafes but can't make reservations or write reviews
 
 
-## 3) Create and search restaurants (3 days)
-* Users can create restaurants
+## 3) Cafes
+* Index and show pages for all cafes
+
+## 4) Search (3 days)
 * Users can search for restaurants by name, date, animal
 * Users can view a list of restaurants based on search words
 
 
-## 4) Reservations (2 days)
+## 5) Reservations (2 days)
 * Users should be able to make reservations and receive confirmation on date/time
 * Users can edit reservations
 
-## 5) Ratings/reviews (1.5 days)
+## 6) Ratings/reviews (1.5 days)
 * Users will be able to rate up to 5 stars
 * give 1- 5 for the following categories (Overall Food Service Ambience)
 * Users write a body of text for the review
 * User's name will appear along with location and number of reviews
 
-## 6) Profile page (1 day)
+## bonus) Profile page (1 day)
 * profile page should have list of favorite restaurants
 * upcoming / cancelled / past reservations
 * reviews made by user
