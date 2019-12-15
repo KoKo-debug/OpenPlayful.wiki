@@ -80,3 +80,4 @@
 |----------------|-----------|-------------------------|
 |id              |integer    |not null, primary key    |
 |url             |string     |not null                 |    
+|cafe_id         |integer    |not null                 |  
