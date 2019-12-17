@@ -17,16 +17,15 @@ Welcome to the OpenPlayful wiki!
 * Users can search for restaurants by name, date, animal
 * Users can view a list of restaurants based on search words
 
-
-## 5) Reservations (2 days)
-* Users should be able to make reservations and receive confirmation on date/time
-* Users can edit reservations
-
-## 6) Ratings/reviews (1.5 days)
+## 5) Ratings/reviews (1.5 days)
 * Users will be able to rate up to 5 stars
 * give 1- 5 for the following categories (Overall Food Service Ambience)
 * Users write a body of text for the review
 * User's name will appear along with location and number of reviews
+
+## 6) Reservations (2 days)
+* Users should be able to make reservations and receive confirmation on date/time
+* Users can edit reservations
 
 ## bonus) Profile page (1 day)
 * profile page should have list of favorite restaurants
